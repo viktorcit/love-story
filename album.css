@@ -1,0 +1,204 @@
+body {
+    margin: 0;
+    background: black;
+    color: white;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.album-container {
+    position: relative;
+    width: 80%;
+    max-width: 900px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.image-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+#albumImage {
+    max-width: 100%;
+    max-height: 75vh;
+    border-radius: 20px;
+    box-shadow: 0 0 40px rgba(255, 77, 109, 0.4);
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.nav-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-55%);
+    font-size: 40px;
+    background: rgba(255, 77, 109, 0.2);
+    border: none;
+    color: #ff4d6d;
+    cursor: pointer;
+    padding: 5px 20px;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.nav-btn:hover {
+    background: rgba(255, 77, 109, 0.5);
+    transform: translateY(-50%) scale(1.1);
+}
+
+.left {
+    left: -60px;
+}
+
+.right {
+    right: -60px;
+}
+
+#downloadBtn {
+    margin-top: 30px;
+    padding: 12px 30px;
+    border-radius: 14px;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    background: #ff4d6d;
+    color: white;
+    transition: 0.3s;
+}
+
+#downloadBtn:hover {
+    transform: scale(1.05);
+}
+
+#imageCounter {
+    position: relative;
+    bottom: -120px;
+    font-size: 16px;
+    color: #ff85a2;
+    text-shadow: 0 0 10px #ff4d6d;
+}
+
+@media (max-width: 768px) {
+
+    .nav-btn {
+        font-size: 28px;
+        padding: 8px 14px;
+    }
+
+    .left {
+        left: 10px;
+    }
+
+    .right {
+        right: 10px;
+    }
+
+    #imageCounter {
+        bottom: -25px;
+        font-size: 14px;
+    }
+}
+
+#pageFade {
+    position: fixed;
+    inset: 0;
+    background: black;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.8s ease;
+    z-index: 9999;
+}
+
+#pageFade.active {
+    opacity: 1;
+}
+
+.albumTitle {
+    margin-bottom: 20px;
+    font-size: 28px;
+    color: #ff85a2;
+    text-shadow: 0 0 15px #ff4d6d;
+    animation: fadeDown 1s ease forwards;
+}
+
+@keyframes fadeDown {
+    from {
+        opacity: 0;
+        transform: translateY(-15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#albumMusicToggle {
+    position: fixed;
+    bottom: 15px;
+    left: 20px;
+    z-index: 1000;
+
+    width: 40px;
+    height: 40px;
+
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+
+    background: rgba(255, 77, 109, 0.2);
+    color: #ff4d6d;
+    font-size: 18px;
+
+    transition: 0.3s;
+}
+
+#albumMusicToggle:hover {
+    background: rgba(255, 77, 109, 0.5);
+    transform: scale(1.1);
+}
+
+#pageFade {
+    position: fixed;
+    inset: 0;
+    background: black;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 2s ease;
+    z-index: 9999;
+}
+
+#pageFade.active {
+    opacity: 1;
+}
+
+#hearts {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 0;
+}
+
+.heart {
+    position: absolute;
+    animation: floatUp linear forwards;
+    opacity: 0.8;
+}
+
+@keyframes floatUp {
+    from {
+        transform: translateY(100vh);
+        opacity: 1;
+    }
+    to {
+        transform: translateY(-10vh);
+        opacity: 0;
+    }
+}

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html> 
+<head>
+    <meta charset="UTF-8">
+    <meta name = "viewport" content="width = device-width, initial-scale=1.0"> 
+    <title>Для моей любви❤️</title>
+
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="hearts"></div>
+
+
+    <div class = "container">
+        <h1 id="mainQuestion">
+            Хочу начать этот день с вопроса: ты меня любишь?
+        </h1>
+
+        
+        <img id="mainImage" src="assets/catsImage/cat_default.png" alt="Котик">
+
+        <p id="subText"></p>
+
+        <div class="buttons">
+            <button id="yesBtn"> Да💖</button>
+            <button id ="noBtn"> Нет😼</button>
+            <button id="continueBtn">Продолжить</button>
+        </div>
+
+    </div>
+
+    <div class="story hidden" id="storyStage">
+
+        <button id="musicToggle">🔊</button>
+
+    <div class="story-text-zone">
+
+        <video id="storyVideo" autoplay muted loop playsinline>
+            <source src="assets/video/background.mp4" type="video/mp4">
+        </video>
+
+        <div class="video-overlay"></div>
+
+        <div id="storyText"></div>
+        <div id="heartHint">жмякай:)</div>
+        <div id="finalHeart">🩷</div>
+
+    </div>
+
+    <div class="story-controls">
+        <button id="nextTextBtn">Начать</button>
+    </div>
+
+    <div id="pageFade"></div>
+
+        <audio id="bgMusic" src="assets/music/background.mp3" loop></audio>
+        <audio id="clickSound" src="assets/sounds/clickSound.mp3"></audio>
+        <audio id="boomSound" src="assets/sounds/explosion.mp3"></audio>
+    <script src="script.js"></script>
+</body> 
+</html>
